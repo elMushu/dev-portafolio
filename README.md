@@ -23,7 +23,7 @@ npm run preview  # serve the production build locally
 | `public/` | Files served as they are: favicon, social image, `robots.txt`, `sitemap.xml`, the resume PDF |
 | `docs/portfolio-text.md` | The approved wording of the whole site. Keep it in sync with the data files |
 
-To change a text, edit the data file or component that holds it. To change the resume, replace `public/resume/CV_JazerTorres.pdf` (same name, so the links keep working).
+To change a text, edit the data file or component that holds it. To change the resume, replace `public/resume/CV_Jazer_Torres_EN.pdf` (main, English) and `public/resume/CV_Jazer_Torres_ES.pdf` (Spanish). Keep those exact names so the links keep working.
 
 ## Deploy (Vercel)
 

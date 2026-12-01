@@ -3,13 +3,14 @@ export const site = {
   fullName: 'Ery Jazer Torres Ramos',
   role: 'Backend Software Engineer',
   description:
-    'Jazer Torres (Ery Jazer Torres Ramos) is a Backend Software Engineer with 2.5+ years in banking, building Java and Spring Boot microservices and REST APIs.',
+    'Jazer Torres (Ery Jazer Torres Ramos) is a Backend Software Engineer with 2.5+ years in digital banking, building Java and Spring Boot microservices and REST APIs.',
   location: 'Monterrey, Nuevo León, Mexico',
-  availability: 'Open to on-site, hybrid, or remote',
+  availability: 'Open to on-site, hybrid, or remote roles',
   email: 'eryjazer@gmail.com',
-  github: 'https://github.com/elMushu',
   linkedin: 'https://www.linkedin.com/in/eryjazer/',
-  resume: '/resume/CV_JazerTorres.pdf',
+  // Both live in public/resume/. The site is in English, so English is the main one.
+  resumeEn: '/resume/CV_Jazer_Torres_EN.pdf',
+  resumeEs: '/resume/CV_Jazer_Torres_ES.pdf',
 } as const;
 
 export const navLinks = [

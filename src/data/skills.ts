@@ -1,4 +1,4 @@
-// Skills grouped by category, exactly as in the resume (CV_JazerTorres.pdf, updated Oct 2026).
+// Skills grouped by category, exactly as in the English resume (CV_Jazer_Torres_EN.pdf, Dec 2026).
 // No percentages or levels on purpose: a plain list is more honest and easier to scan.
 // Order matters: backend-related categories come first because that is the target role.
 
@@ -9,7 +9,7 @@ export interface SkillCategory {
 
 export const skillCategories: SkillCategory[] = [
   {
-    name: 'Programming',
+    name: 'Languages',
     items: ['Java', 'SQL', 'JavaScript'],
   },
   {
@@ -36,7 +36,14 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     name: 'DevOps & Tools',
-    items: ['Git', 'GitHub Actions', 'Maven', 'OpenShift', 'JasperReports', 'Jira'],
+    items: [
+      'Git',
+      'CI/CD (GitHub Actions)',
+      'Maven',
+      'OpenShift (Kubernetes)',
+      'JasperReports',
+      'Jira',
+    ],
   },
   {
     name: 'AI-Assisted Engineering',

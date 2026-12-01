@@ -5,12 +5,11 @@ import Icon from './Icon.astro';
 import portrait from '../assets/jazer-torres-portrait.jpg';
 
 const intro =
-  '2.5+ years in banking (Banregio / Hey Banco), building Java and Spring Boot microservices, REST APIs, and internal automation tools used by 100–200 developers, with hands-on production support and AI-assisted engineering.';
+  '2.5+ years in digital banking (Banregio / Hey Banco), building microservices and REST APIs with Spring Boot and taking them to production on OpenShift (Kubernetes), with automated testing, code quality, and incident support.';
 
-const focusAreas = ['Java', 'Spring Boot', 'Microservices', 'REST APIs'];
+const focusAreas = ['Java', 'Spring Boot', 'Microservices', 'REST APIs', 'SQL'];
 
 const links = [
-  { label: 'GitHub', icon: 'github', href: site.github },
   { label: 'LinkedIn', icon: 'linkedin', href: site.linkedin },
   { label: 'Email', icon: 'email', href: `mailto:${site.email}` },
 ] as const;
@@ -58,8 +57,13 @@ const courtLines = [
       <p class="hero__intro">{intro}</p>
 
       <div class="hero__actions">
-        <a class="button button--primary" href={site.resume} download>
+        <a class="button button--primary" href={site.resumeEn} download>
           Download CV
+          <span class="button__icon" aria-hidden="true">↓</span>
+        </a>
+        {/* Spanish version for Spanish-speaking recruiters; lang="es" so screen readers switch voice */}
+        <a class="button button--outline" href={site.resumeEs} download lang="es">
+          CV en español
           <span class="button__icon" aria-hidden="true">↓</span>
         </a>
       </div>

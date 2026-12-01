@@ -1,13 +1,13 @@
 # Portfolio text (for audit)
 
-Everything a visitor reads on jazertorres.com, in page order. Generated from the built site, so it matches what is actually published. Source of truth for the content: the resume (CV_JazerTorres.pdf, updated Oct 2026).
+Everything a visitor reads on jazertorres.com, in page order. Generated from the built site, so it matches what is actually published. Source of truth for the content: the English resume (CV_Jazer_Torres_EN.pdf, Dec 2026).
 
 This file lives in docs/, outside public/, so it is not published. Regenerate it after changing any text.
 
 ## METADATA
 
 - Page title: Jazer Torres | Backend Software Engineer
-- Meta description: Jazer Torres (Ery Jazer Torres Ramos) is a Backend Software Engineer with 2.5+ years in banking, building Java and Spring Boot microservices and REST APIs.
+- Meta description: Jazer Torres (Ery Jazer Torres Ramos) is a Backend Software Engineer with 2.5+ years in digital banking, building Java and Spring Boot microservices and REST APIs.
 - Language: en
 
 Skip to content
@@ -32,18 +32,18 @@ Menu
 
 Backend Software Engineer
 
-Monterrey, Nuevo León, Mexico · Open to on-site, hybrid, or remote
+Monterrey, Nuevo León, Mexico · Open to on-site, hybrid, or remote roles
 
 - Java
 - Spring Boot
 - Microservices
 - REST APIs
+- SQL
 
-2.5+ years in banking (Banregio / Hey Banco), building Java and Spring Boot microservices, REST APIs, and internal automation tools used by 100–200 developers, with hands-on production support and AI-assisted engineering.
+2.5+ years in digital banking (Banregio / Hey Banco), building microservices and REST APIs with Spring Boot and taking them to production on OpenShift (Kubernetes), with automated testing, code quality, and incident support.
 
-Download CV
+Download CV CV en español
 
-- GitHub
 - LinkedIn
 - Email
 
@@ -53,11 +53,9 @@ Download CV
 
 #### About
 
-Backend Software Engineer with 2.5+ years in banking (Banregio / Hey Banco), building Java and Spring Boot microservices, REST APIs, and internal automation tools used by 100–200 developers, with hands-on production support and AI-assisted engineering.
+Hands-on Java and Spring experience since 2019. It started with a part-time internship at Universidad de Montemorelos, on systems used every day by students, faculty, and staff, which is where backend work became the direction. A part-time front-end internship at OneCard followed, adding REST APIs, SQL Server and transaction monitoring. Then came Banregio / Hey Banco: first as a Backend Development Intern, then as a Junior Backend Developer, building microservices and internal tools that run in production.
 
-The path began in 2019 with a part-time internship at Universidad de Montemorelos, on systems used every day by students, faculty, and staff. Backend work became the direction there. A part-time Front-End internship at OneCard followed, bringing REST APIs, SQL and transaction monitoring into the picture. Then came Banregio / Hey Banco: first as an intern, then as a Junior Backend Developer.
-
-Building with Java and Spring since 2019, with a focus on code that is easy to maintain and well tested. The next step is growing within an international, English-speaking engineering team.
+The focus is on code that is easy to maintain and well tested, on automating internal processes with measurable impact, and on using AI (Claude) to speed up development. The next step is growing within an international, English-speaking engineering team.
 
 **Education**
 
@@ -71,9 +69,9 @@ Aug 2019 – May 2024 · GPA 9.09/10
 
 Spanish: Native
 
-English: B2 (Upper-Intermediate)
+English: B2 (Upper-intermediate)
 
-##### Hobbies
+**Hobbies**
 
 - Tennis
 - Gym
@@ -94,14 +92,14 @@ Monterrey, Nuevo León, Mexico
 
 Remote
 
-Financial Services / Banking Technology
+Digital Banking / Financial Services
 
 - Junior Backend Developer Nov 2024 – Aug 2026
-- Backend Developer Intern Jan 2024 – Nov 2024
+- Backend Development Intern Jan 2024 – Nov 2024
 
-Backend engineering in banking: Java and Spring Boot microservices, REST APIs and internal automation tools, growing from Backend Developer Intern to Junior Backend Developer with increasing autonomy and responsibility.
+Backend engineering in digital banking: Java and Spring Boot microservices and REST APIs taken to production on OpenShift (Kubernetes), plus internal automation tools. The path ran from Backend Development Intern to Junior Backend Developer, with increasing autonomy and responsibility.
 
-- Java 11
+- Java
 - Spring Boot
 - Spring Data JPA
 - Hibernate
@@ -121,27 +119,27 @@ Backend engineering in banking: Java and Spring Boot microservices, REST APIs an
 
 Key contributions
 
-**Microservices development**
-
-Developed and maintained 10+ Java 11/Spring Boot microservices and REST APIs for Toolbox, an internal platform of ~30 automation tools available to 500+ developers (100–200 active users), with persistence in PostgreSQL, Sybase, and Redis.
-
 **Customer authentication refactor**
 
-Refactored the customer authentication flow across ~12 microservices to retire a legacy user type, preserving individual, business, and self-employed customer scenarios; validated with Android/iOS test matrices and released to all environments.
+Refactored the customer authentication flow across ~12 microservices to retire a legacy user type without affecting individual, business, or sole-proprietor customers; validated it with Android/iOS test matrices and released it to all environments with zero incidents.
+
+**Microservices development**
+
+Built and maintained 10+ Java/Spring Boot microservices and REST APIs for Toolbox, an internal platform of ~30 automation tools used by 500+ developers (100–200 active), backed by PostgreSQL, Sybase, and Redis.
 
 **Testing, quality and production support**
 
-Wrote unit, integration, and regression tests (JUnit, Mockito), resolved SonarQube and Checkmarx findings, and backed up production incident response and deployments within a 10–15 person Scrum team.
+Wrote unit, integration, and regression tests (JUnit, Mockito), fixed SonarQube and Checkmarx findings, and supported production incidents and deployments in a 10–15-person Scrum team.
 
 Case Study 01
 
 ###### Process Automation & Toolbox Reporting
 
-Toolbox is an internal platform of ~30 automation tools available to 500+ developers (100–200 active users). The work focused on replacing manual database queries and updates with faster, less error-prone self-service workflows.
+Toolbox is an internal platform of ~30 automation tools used by 500+ developers (100–200 active). The work focused on replacing manual database queries and changes with self-service flows.
 
 Contribution
 
-- Built 1 new tool and optimized 8+ existing ones that automate repetitive tasks for the bank's development teams.
+- Built 1 new tool and optimized 8+ existing ones, reducing time and errors for development teams.
 - Automated Toolbox's daily, weekly, and monthly usage report with Spring Boot, Java Swing, and JasperReports.
 
 Outcome
@@ -163,11 +161,11 @@ Case Study 02
 
 ###### AI-Assisted Documentation Pipeline
 
-A multi-repository AI documentation workflow for 3 internal banking services, planned for bank-wide use.
+A multi-repository AI documentation workflow, released for 3 internal services.
 
 Contribution
 
-- Evolved a starter template into a multi-repository AI documentation workflow using Claude, GitHub Actions, and service.yaml.
+- Turned a documentation template into a multi-repository AI workflow using Claude, GitHub Actions, and service.yaml, and released it for 3 internal services.
 
 Outcome
 
@@ -186,12 +184,12 @@ Case Study 03
 
 ###### High Availability Initiative
 
-A High Availability initiative across Banregio and Hey Banco to standardize YAML/OpenShift microservice configurations.
+A High Availability initiative at Banregio and Hey Banco to standardize microservice YAML configurations on OpenShift.
 
 Contribution
 
-- Coordinated with multiple development teams to standardize YAML/OpenShift microservice configurations.
-- Troubleshot deployment issues.
+- Coordinated with multiple teams to standardize microservice YAML configurations on OpenShift.
+- Resolved deployment issues.
 - OpenShift
 - YAML
 - Cross-team coordination
@@ -199,7 +197,7 @@ Contribution
 
 Professional growth
 
-Moving from intern to Junior Backend Developer meant gradually taking on more autonomy and responsibility: from guided tasks to refactoring the customer authentication flow across ~12 microservices, coordinating configuration work with other teams, evolving an AI documentation workflow, and backing up production incident response.
+Moving from intern to Junior Backend Developer meant gradually taking on more autonomy and responsibility: from guided tasks to refactoring the customer authentication flow across ~12 microservices with zero incidents, coordinating configuration work with other teams, turning a documentation template into an AI workflow, and supporting production incidents and deployments.
 
 ##### OneCard
 
@@ -209,9 +207,9 @@ Hybrid
 
 Financial Technology / Prepaid Cards
 
-- Front-End Developer Intern (Part-Time) Jan 2022 – Jul 2023
+- Front-End Development Intern (Part-time) Jan 2022 – Jul 2023
 
-A part-time internship of approximately 1 year and 7 months, done alongside university studies. It spanned ~5 internal features, with hands-on work in REST API integration, SQL Server and Front-End development in a financial technology environment.
+A part-time internship of approximately 1 year and 7 months, done alongside university studies. It spanned ~5 internal features, with hands-on work in REST API integration, SQL Server and front-end development in a financial technology environment.
 
 - REST APIs
 - JSON
@@ -241,13 +239,13 @@ Case Study 04
 
 ###### Transaction Monitoring Application
 
-A production transaction-monitoring app used for near-real-time monitoring of OneCard product transactions. The work centered on its Front-End.
+A production transaction-monitoring app used for near-real-time monitoring of OneCard product transactions. The work centered on its front end.
 
 Contribution
 
 - Built the front end with JavaScript, jQuery, and Chart.js, including 4 near-real-time charts showing successful transactions, failed transactions, transaction volume and recent activity, with approximately 3 hours of transaction history.
 - Integrated REST APIs with the backend team to display transaction data in near real time.
-- Implemented visual and sound alerts that trigger after more than 5 consecutive failed transactions.
+- Implemented visual and audio alerts that trigger after 5+ consecutive failed transactions.
 - Chart.js
 - JavaScript
 - jQuery
@@ -255,7 +253,7 @@ Contribution
 
 Professional growth
 
-Practical exposure to financial systems, REST API integration, SQL, transaction monitoring and the collaboration between Front-End and Backend teams.
+Practical exposure to financial systems, REST API integration, SQL, transaction monitoring and the collaboration between front-end and backend teams.
 
 ##### Universidad de Montemorelos
 
@@ -265,11 +263,11 @@ On-site
 
 Enterprise / Academic Systems
 
-- Software Developer Intern (Part-Time) Aug 2019 – Dec 2021
+- Software Development Intern (Part-time) Aug 2019 – Dec 2021
 
 The first professional software development experience: a part-time internship of approximately 2 years and 5 months, delivering 20+ features across ~3 internal systems.
 
-- Java 11
+- Java
 - Spring Boot
 - Spring MVC
 - JPA / Hibernate
@@ -290,7 +288,7 @@ Key contributions
 
 Most of the work went into the Academic System, used daily by students, faculty, and staff, with additional work on the Asset Management System and one more institutional system.
 
-**Backend and frontend development**
+**Backend and front-end development**
 
 Worked in a monolithic MVC architecture on business logic, validation, repositories, entities, exception handling, document generation and maintenance of existing applications, and developed and redesigned administrative screens, forms, UI components and asynchronous interactions.
 
@@ -300,7 +298,7 @@ Translated requirements from Finance and other departments into system changes w
 
 Professional growth
 
-The work moved from highly guided tasks toward more complex requirements and greater participation in evaluating solutions. This stage set the foundations in Java, Spring, databases, persistence and Full Stack development, and it is where the interest in Backend Engineering began.
+The work moved from highly guided tasks toward more complex requirements and greater participation in evaluating solutions. This stage set the foundations in Java, Spring, databases, persistence and full-stack development, and it is where the interest in backend engineering began.
 
 ---
 
@@ -308,7 +306,7 @@ The work moved from highly guided tasks toward more complex requirements and gre
 
 #### Skills
 
-##### Programming
+##### Languages
 
 - Java
 - SQL
@@ -345,9 +343,9 @@ The work moved from highly guided tasks toward more complex requirements and gre
 ##### DevOps & Tools
 
 - Git
-- GitHub Actions
+- CI/CD (GitHub Actions)
 - Maven
-- OpenShift
+- OpenShift (Kubernetes)
 - JasperReports
 - Jira
 
@@ -372,8 +370,8 @@ The work moved from highly guided tasks toward more complex requirements and gre
 
 - Email eryjazer@gmail.com
 - LinkedIn linkedin.com/in/eryjazer
-- GitHub github.com/elMushu
-- Resume Download PDF
+- Resume · English Download PDF
+- Resume · Spanish Descargar PDF
 
 ---
 

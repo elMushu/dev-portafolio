@@ -6,12 +6,21 @@ import Icon from './Icon.astro';
 const readable = (url: string) =>
   url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 
-const channels = [
+type Channel = {
+  label: string;
+  icon: 'email' | 'linkedin' | 'resume';
+  value: string;
+  href: string;
+  download?: boolean;
+  lang?: string;
+};
+
+const channels: Channel[] = [
   { label: 'Email', icon: 'email', value: site.email, href: `mailto:${site.email}` },
   { label: 'LinkedIn', icon: 'linkedin', value: readable(site.linkedin), href: site.linkedin },
-  { label: 'GitHub', icon: 'github', value: readable(site.github), href: site.github },
-  { label: 'Resume', icon: 'resume', value: 'Download PDF', href: site.resume },
-] as const;
+  { label: 'Resume · English', icon: 'resume', value: 'Download PDF', href: site.resumeEn, download: true },
+  { label: 'Resume · Spanish', icon: 'resume', value: 'Descargar PDF', href: site.resumeEs, download: true, lang: 'es' },
+];
 ---
 
 <section
@@ -28,14 +37,14 @@ const channels = [
       {
         channels.map((channel) => (
           <li>
-            <a class="channel" href={channel.href}>
+            <a class="channel" href={channel.href} download={channel.download}>
               <span class="channel__head">
                 <span class="channel__icon">
                   <Icon name={channel.icon} />
                 </span>
                 <span class="mono-label">{channel.label}</span>
               </span>
-              <span class="channel__value">{channel.value}</span>
+              <span class="channel__value" lang={channel.lang}>{channel.value}</span>
               <span class="channel__arrow" aria-hidden="true">↗</span>
             </a>
           </li>

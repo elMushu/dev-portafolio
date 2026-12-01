@@ -1,9 +1,9 @@
 ---
-// Wording comes from docs/portfolio-text.md (the approved final text). Keep the two in sync.
+// Source: the English resume (CV_Jazer_Torres_EN.pdf). docs/portfolio-text.md is generated from the site.
+// No first person, and no repeat of the hero summary: About tells the path instead.
 const paragraphs = [
-  'Backend Software Engineer with 2.5+ years in banking (Banregio / Hey Banco), building Java and Spring Boot microservices, REST APIs, and internal automation tools used by 100–200 developers, with hands-on production support and AI-assisted engineering.',
-  "The path began in 2019 with a part-time internship at Universidad de Montemorelos, on systems used every day by students, faculty, and staff. Backend work became the direction there. A part-time Front-End internship at OneCard followed, bringing REST APIs, SQL and transaction monitoring into the picture. Then came Banregio / Hey Banco: first as an intern, then as a Junior Backend Developer.",
-  'Building with Java and Spring since 2019, with a focus on code that is easy to maintain and well tested. The next step is growing within an international, English-speaking engineering team.',
+  'Hands-on Java and Spring experience since 2019. It started with a part-time internship at Universidad de Montemorelos, on systems used every day by students, faculty, and staff, which is where backend work became the direction. A part-time front-end internship at OneCard followed, adding REST APIs, SQL Server and transaction monitoring. Then came Banregio / Hey Banco: first as a Backend Development Intern, then as a Junior Backend Developer, building microservices and internal tools that run in production.',
+  'The focus is on code that is easy to maintain and well tested, on automating internal processes with measurable impact, and on using AI (Claude) to speed up development. The next step is growing within an international, English-speaking engineering team.',
 ];
 
 const hobbies = [
@@ -24,7 +24,7 @@ const facts = [
   },
   {
     term: 'Languages',
-    details: ['Spanish: Native', 'English: B2 (Upper-Intermediate)'],
+    details: ['Spanish: Native', 'English: B2 (Upper-intermediate)'],
   },
 ];
 ---
@@ -51,23 +51,24 @@ const facts = [
               </div>
             ))
           }
+          <div class="facts__item">
+            <dt>Hobbies</dt>
+            <dd>
+              <ul class="hobbies__list">
+                {
+                  hobbies.map((hobby) => (
+                    <li>
+                      <span class="hobbies__emoji" aria-hidden="true">
+                        {hobby.emoji}
+                      </span>
+                      {hobby.label}
+                    </li>
+                  ))
+                }
+              </ul>
+            </dd>
+          </div>
         </dl>
-
-        <aside class="hobbies" aria-labelledby="hobbies-title">
-          <h3 id="hobbies-title" class="hobbies__title">Hobbies</h3>
-          <ul class="hobbies__list">
-            {
-              hobbies.map((hobby) => (
-                <li>
-                  <span class="hobbies__emoji" aria-hidden="true">
-                    {hobby.emoji}
-                  </span>
-                  {hobby.label}
-                </li>
-              ))
-            }
-          </ul>
-        </aside>
       </div>
     </div>
   </div>
@@ -126,24 +127,13 @@ const facts = [
     margin: 0;
   }
 
-  .hobbies {
-    padding: var(--space-md);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    background: var(--surface);
-  }
 
-  .hobbies__title {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: var(--color-heading);
-  }
 
   .hobbies__list {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 0.75rem;
-    margin-top: var(--space-sm);
+    gap: 0.5rem;
+    margin-top: 0.25rem;
     padding: 0;
     list-style: none;
   }

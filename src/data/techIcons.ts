@@ -52,6 +52,8 @@ const L = Object.fromEntries(
 ) as Record<keyof typeof logos, TechIcon>;
 
 export const techIcons: Record<string, TechIcon> = {
+  "CI/CD (GitHub Actions)": L["githubactions"],
+  "OpenShift (Kubernetes)": L["redhatopenshift"],
   "Hibernate": L["hibernate"],
   "Jira": L["jira"],
   "Postman": L["postman"],
@@ -59,7 +61,6 @@ export const techIcons: Record<string, TechIcon> = {
   "JWT": L["jsonwebtokens"],
   "Spring Security": L["springsecurity"],
   "Java": L["java-plain"],
-  "Java 11": L["java-plain"],
   "Spring Boot": L["springboot"],
   "Spring MVC": L["spring"],
   "Spring Data JPA": L["spring"],
