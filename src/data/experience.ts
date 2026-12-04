@@ -1,5 +1,5 @@
 // Professional experience, most recent first.
-// Source of truth: the English resume (CV_Jazer_Torres_EN.pdf, Dec 2026). Where this file adds detail,
+// Source of truth: the English resume (CV_Jazer_Torres_EN.pdf, updated Dec 3, 2026). Where this file adds detail,
 // it comes from CLAUDE.md and does not contradict the resume. Keep docs/portfolio-text.md in sync.
 // Writing rules: no first person ("I"); "front-end" as an adjective, "front end" as a noun,
 // "Front-End" only inside job titles.
@@ -58,16 +58,15 @@ export interface Job {
 
 export const jobs: Job[] = [
   {
-    company: 'Banregio / Hey Banco',
+    company: 'Banregio',
     location: 'Monterrey, Nuevo León, Mexico',
     workMode: 'Remote',
     industry: 'Digital Banking / Financial Services',
     positions: [
-      { title: 'Junior Backend Developer', period: 'Nov 2024 – Aug 2026' },
-      { title: 'Backend Development Intern', period: 'Jan 2024 – Nov 2024' },
+      { title: 'Junior Backend Developer', period: 'Jan 2024 – Aug 2026' },
     ],
     summary:
-      'Backend engineering in digital banking: Java and Spring Boot microservices and REST APIs taken to production on OpenShift (Kubernetes), plus internal automation tools. The path ran from Backend Development Intern to Junior Backend Developer, with increasing autonomy and responsibility.',
+      'Backend engineering in digital banking: Java and Spring Boot microservices and REST APIs taken to production on OpenShift (Kubernetes), plus internal automation tools that make other teams’ work easier.',
     technologies: [
       'Java',
       'Spring Boot',
@@ -163,7 +162,7 @@ export const jobs: Job[] = [
       },
     ],
     growth:
-      'Moving from intern to Junior Backend Developer meant gradually taking on more autonomy and responsibility: from guided tasks to refactoring the customer authentication flow across ~12 microservices with zero incidents, coordinating configuration work with other teams, turning a documentation template into an AI workflow, and supporting production incidents and deployments.',
+      'Over 2.5+ years the work grew from guided tasks to refactoring the customer authentication flow across ~12 microservices with zero incidents, coordinating configuration work with other teams, turning a documentation template into an AI workflow, and supporting production incidents and deployments.',
   },
   {
     company: 'OneCard',

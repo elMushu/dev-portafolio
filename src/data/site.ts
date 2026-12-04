@@ -5,7 +5,6 @@ export const site = {
   description:
     'Jazer Torres (Ery Jazer Torres Ramos) is a Backend Software Engineer with 2.5+ years in digital banking, building Java and Spring Boot microservices and REST APIs.',
   location: 'Monterrey, Nuevo León, Mexico',
-  availability: 'Open to on-site, hybrid, or remote roles',
   email: 'eryjazer@gmail.com',
   linkedin: 'https://www.linkedin.com/in/eryjazer/',
   // Both live in public/resume/. The site is in English, so English is the main one.

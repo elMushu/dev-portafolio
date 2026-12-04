@@ -5,7 +5,7 @@
 // Sources:
 // - Simple Icons 13.21.0 (CC0 1.0): most logos.
 // - Devicon 2.16.0 (MIT): Java (the Simple Icons set has no Java cup).
-// No logo available in either set: SQL Server, Sybase, Mockito, JasperReports, Java Swing.
+// No logo available in either set: SQL Server, Sybase, Mockito, JasperReports, Java Swing, Lombok.
 // Each logo is a trademark of its owner and is used here only to name the technology.
 
 export interface TechIcon {
@@ -52,12 +52,13 @@ const L = Object.fromEntries(
 ) as Record<keyof typeof logos, TechIcon>;
 
 export const techIcons: Record<string, TechIcon> = {
-  "CI/CD (GitHub Actions)": L["githubactions"],
+  "JPA/Hibernate": L["hibernate"],
+  "OpenAPI/Swagger": L["swagger"],
+  "GitHub Actions (CI/CD)": L["githubactions"],
   "OpenShift (Kubernetes)": L["redhatopenshift"],
   "Hibernate": L["hibernate"],
   "Jira": L["jira"],
   "Postman": L["postman"],
-  "Swagger/OpenAPI": L["swagger"],
   "JWT": L["jsonwebtokens"],
   "Spring Security": L["springsecurity"],
   "Java": L["java-plain"],

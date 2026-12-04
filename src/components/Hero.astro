@@ -5,7 +5,7 @@ import Icon from './Icon.astro';
 import portrait from '../assets/jazer-torres-portrait.jpg';
 
 const intro =
-  '2.5+ years in digital banking (Banregio / Hey Banco), building microservices and REST APIs with Spring Boot and taking them to production on OpenShift (Kubernetes), with automated testing, code quality, and incident support.';
+  '2.5+ years in digital banking, building with Java and Spring since 2019. Focused on reliable services and tools that make other teams’ work easier, especially when they automate manual, repetitive tasks.';
 
 const focusAreas = ['Java', 'Spring Boot', 'Microservices', 'REST APIs', 'SQL'];
 
@@ -48,7 +48,7 @@ const courtLines = [
     <div class="hero__content">
       <h1 id="hero-title" class="hero__title">{site.name}</h1>
       <p class="hero__role">{site.role}</p>
-      <p class="hero__location"><span class="nowrap">{site.location} ·</span> <span class="nowrap">{site.availability}</span></p>
+      <p class="hero__location">{site.location}</p>
 
       <ul class="hero__focus" aria-label="Professional focus">
         {focusAreas.map((area) => <li>{area}</li>)}

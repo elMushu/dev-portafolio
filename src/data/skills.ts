@@ -1,4 +1,4 @@
-// Skills grouped by category, exactly as in the English resume (CV_Jazer_Torres_EN.pdf, Dec 2026).
+// Skills grouped by category, exactly as in the English resume (CV_Jazer_Torres_EN.pdf, updated Dec 3, 2026).
 // No percentages or levels on purpose: a plain list is more honest and easier to scan.
 // Order matters: backend-related categories come first because that is the target role.
 
@@ -13,22 +13,25 @@ export const skillCategories: SkillCategory[] = [
     items: ['Java', 'SQL', 'JavaScript'],
   },
   {
-    name: 'Backend',
+    name: 'Frameworks & Libraries',
     items: [
       'Spring Boot',
       'Spring MVC',
       'Spring Data JPA',
-      'Hibernate',
       'Spring Security',
-      'JWT',
-      'REST APIs',
-      'Microservices',
-      'Swagger/OpenAPI',
+      'JPA/Hibernate',
+      'Lombok',
+      'JasperReports',
+      'Thymeleaf',
     ],
   },
   {
-    name: 'Databases',
-    items: ['PostgreSQL', 'Sybase', 'Oracle', 'SQL Server', 'Redis'],
+    name: 'Architecture & APIs',
+    items: ['Microservices', 'REST APIs', 'JWT', 'OpenAPI/Swagger'],
+  },
+  {
+    name: 'Databases & Caching',
+    items: ['PostgreSQL', 'Oracle', 'SQL Server', 'Sybase ASE', 'Redis'],
   },
   {
     name: 'Testing & Quality',
@@ -38,10 +41,9 @@ export const skillCategories: SkillCategory[] = [
     name: 'DevOps & Tools',
     items: [
       'Git',
-      'CI/CD (GitHub Actions)',
+      'GitHub Actions (CI/CD)',
       'Maven',
       'OpenShift (Kubernetes)',
-      'JasperReports',
       'Jira',
     ],
   },

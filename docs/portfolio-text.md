@@ -32,7 +32,7 @@ Menu
 
 Backend Software Engineer
 
-Monterrey, Nuevo León, Mexico · Open to on-site, hybrid, or remote roles
+Monterrey, Nuevo León, Mexico
 
 - Java
 - Spring Boot
@@ -40,7 +40,7 @@ Monterrey, Nuevo León, Mexico · Open to on-site, hybrid, or remote roles
 - REST APIs
 - SQL
 
-2.5+ years in digital banking (Banregio / Hey Banco), building microservices and REST APIs with Spring Boot and taking them to production on OpenShift (Kubernetes), with automated testing, code quality, and incident support.
+2.5+ years in digital banking, building with Java and Spring since 2019. Focused on reliable services and tools that make other teams’ work easier, especially when they automate manual, repetitive tasks.
 
 Download CV CV en español
 
@@ -53,9 +53,9 @@ Download CV CV en español
 
 #### About
 
-Hands-on Java and Spring experience since 2019. It started with a part-time internship at Universidad de Montemorelos, on systems used every day by students, faculty, and staff, which is where backend work became the direction. A part-time front-end internship at OneCard followed, adding REST APIs, SQL Server and transaction monitoring. Then came Banregio / Hey Banco: first as a Backend Development Intern, then as a Junior Backend Developer, building microservices and internal tools that run in production.
+It started in 2019 with a part-time internship at Universidad de Montemorelos, on systems used every day by students, faculty, and staff, which is where backend work became the direction. A part-time front-end internship at OneCard followed, adding REST APIs, SQL Server and transaction monitoring. Then came Banregio, as a Junior Backend Developer, building microservices and internal tools that run in production.
 
-The focus is on code that is easy to maintain and well tested, on automating internal processes with measurable impact, and on using AI (Claude) to speed up development. The next step is growing within an international, English-speaking engineering team.
+Driven by understanding how systems work end to end, by continuous learning, and by using AI to work more efficiently. Collaboration across teams and care for the quality of every delivery come first. The next step is growing within an international, English-speaking engineering team.
 
 **Education**
 
@@ -86,7 +86,7 @@ English: B2 (Upper-intermediate)
 
 Professional work, most recent first, with selected case studies. Case study details have been generalized to protect confidential and proprietary information.
 
-##### Banregio / Hey Banco
+##### Banregio
 
 Monterrey, Nuevo León, Mexico
 
@@ -94,10 +94,9 @@ Remote
 
 Digital Banking / Financial Services
 
-- Junior Backend Developer Nov 2024 – Aug 2026
-- Backend Development Intern Jan 2024 – Nov 2024
+- Junior Backend Developer Jan 2024 – Aug 2026
 
-Backend engineering in digital banking: Java and Spring Boot microservices and REST APIs taken to production on OpenShift (Kubernetes), plus internal automation tools. The path ran from Backend Development Intern to Junior Backend Developer, with increasing autonomy and responsibility.
+Backend engineering in digital banking: Java and Spring Boot microservices and REST APIs taken to production on OpenShift (Kubernetes), plus internal automation tools that make other teams’ work easier.
 
 - Java
 - Spring Boot
@@ -197,7 +196,7 @@ Contribution
 
 Professional growth
 
-Moving from intern to Junior Backend Developer meant gradually taking on more autonomy and responsibility: from guided tasks to refactoring the customer authentication flow across ~12 microservices with zero incidents, coordinating configuration work with other teams, turning a documentation template into an AI workflow, and supporting production incidents and deployments.
+Over 2.5+ years the work grew from guided tasks to refactoring the customer authentication flow across ~12 microservices with zero incidents, coordinating configuration work with other teams, turning a documentation template into an AI workflow, and supporting production incidents and deployments.
 
 ##### OneCard
 
@@ -312,24 +311,30 @@ The work moved from highly guided tasks toward more complex requirements and gre
 - SQL
 - JavaScript
 
-##### Backend
+##### Frameworks & Libraries
 
 - Spring Boot
 - Spring MVC
 - Spring Data JPA
-- Hibernate
 - Spring Security
-- JWT
-- REST APIs
-- Microservices
-- Swagger/OpenAPI
+- JPA/Hibernate
+- Lombok
+- JasperReports
+- Thymeleaf
 
-##### Databases
+##### Architecture & APIs
+
+- Microservices
+- REST APIs
+- JWT
+- OpenAPI/Swagger
+
+##### Databases & Caching
 
 - PostgreSQL
-- Sybase
 - Oracle
 - SQL Server
+- Sybase ASE
 - Redis
 
 ##### Testing & Quality
@@ -343,10 +348,9 @@ The work moved from highly guided tasks toward more complex requirements and gre
 ##### DevOps & Tools
 
 - Git
-- CI/CD (GitHub Actions)
+- GitHub Actions (CI/CD)
 - Maven
 - OpenShift (Kubernetes)
-- JasperReports
 - Jira
 
 ##### AI-Assisted Engineering
